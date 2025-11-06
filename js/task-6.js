@@ -45,6 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
       box.style.width = `${size}px`;
       box.style.height = `${size}px`;
       box.style.backgroundColor = getRandomHexColor();
+      size += 10; //her kutu için boyutu artırma
       box.textContent = i + 1; //kutulara numara ekleme
       box.title = `Size ${size}px x ${size}px`; //boyut bilgisi ekleme
 

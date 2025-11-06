@@ -17,6 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
     body.style.backgroundColor = newColor;
 
     //metni güncelleme
+   const colorSpan = document.querySelector(".color");
     colorSpan.textContent = newColor;
   });
 });

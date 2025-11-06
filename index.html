@@ -66,24 +66,18 @@
       </label>
       <button type="submit">Log in</button>
 
-
-
       <div class="widget">
-  <p>Background color: <span class="color">-</span></p>
-  <button type="button" class="change-color">Change color</button>
+        <p>Background color: <span class="color">-</span></p>
+        <button type="button" class="change-color">Change color</button>
 
+        <div id="controls">
+          <input type="number" min="1" max="100" step="1" />
+          <button type="button" data-create>Create</button>
+          <button type="button" data-destroy>Destroy</button>
+        </div>
 
-
-
-
-  <div id="controls">
-  <input type="number" min="1" max="100" step="1" />
-  <button type="button" data-create>Create</button>
-  <button type="button" data-destroy>Destroy</button>
-</div>
-
-<div id="boxes"></div>
-</div>
+        <div id="boxes"></div>
+      </div>
     </form>
   </body>
 </html>
